@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-paper text-ink font-sans antialiased; }
+@keyframes sweep { to { transform: rotate(360deg); } }
+.sweep { animation: sweep 5s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .sweep { animation: none; } }
